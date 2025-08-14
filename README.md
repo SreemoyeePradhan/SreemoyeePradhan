@@ -1,4 +1,15 @@
-## Hi there 👋
+<h1 align="center">Sreemoyee Pradhan</h1>
+<h3 align="center">AI/ML & Cybersecurity Enthusiast | Lifelong Learner</h3>
+
+---
+
+### 👩‍💻 About Me
+- Passionate about **Artificial Intelligence / Machine Learning** and **Cybersecurity**  
+- Exploring diverse aspects of technology through hands-on projects  
+- Hardworking, curious, and always open to learning  
+- Currently learning **German (B1 level)**  
+- Hobbies: Language learning, listening to music
+  
 
 <!--
 **SreemoyeePradhan/SreemoyeePradhan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
